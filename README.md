@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Anjali2622006/Codes/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Anjali2622006/Codes/tree/master/0027-remove-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Anjali2622006/Codes/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0283-move-zeroes](https://github.com/Anjali2622006/Codes/tree/master/0283-move-zeroes) |
 | [1480-running-sum-of-1d-array](https://github.com/Anjali2622006/Codes/tree/master/1480-running-sum-of-1d-array) |
 ## Two Pointers
 |  |
@@ -17,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/Anjali2622006/Codes/tree/master/0027-remove-element) |
 | [0125-valid-palindrome](https://github.com/Anjali2622006/Codes/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Anjali2622006/Codes/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0283-move-zeroes](https://github.com/Anjali2622006/Codes/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/Anjali2622006/Codes/tree/master/0344-reverse-string) |
 ## Binary Search
 |  |
