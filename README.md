@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/Anjali2622006/Codes/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/Anjali2622006/Codes/tree/master/0141-linked-list-cycle) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Anjali2622006/Codes/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0202-happy-number](https://github.com/Anjali2622006/Codes/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/Anjali2622006/Codes/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/Anjali2622006/Codes/tree/master/0344-reverse-string) |
 | [0876-middle-of-the-linked-list](https://github.com/Anjali2622006/Codes/tree/master/0876-middle-of-the-linked-list) |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Anjali2622006/Codes/tree/master/0141-linked-list-cycle) |
+| [0202-happy-number](https://github.com/Anjali2622006/Codes/tree/master/0202-happy-number) |
 ## Linked List
 |  |
 | ------- |
@@ -59,4 +61,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Anjali2622006/Codes/tree/master/0141-linked-list-cycle) |
+| [0202-happy-number](https://github.com/Anjali2622006/Codes/tree/master/0202-happy-number) |
+## Math
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/Anjali2622006/Codes/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
