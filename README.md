@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Anjali2622006/Codes/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/Anjali2622006/Codes/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Anjali2622006/Codes/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Anjali2622006/Codes/tree/master/0027-remove-element) |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Anjali2622006/Codes/tree/master/0001-two-sum) |
 | [0141-linked-list-cycle](https://github.com/Anjali2622006/Codes/tree/master/0141-linked-list-cycle) |
 | [0202-happy-number](https://github.com/Anjali2622006/Codes/tree/master/0202-happy-number) |
 ## Linked List
