@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/Anjali2622006/Codes/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/Anjali2622006/Codes/tree/master/0287-find-the-duplicate-number) |
 | [1480-running-sum-of-1d-array](https://github.com/Anjali2622006/Codes/tree/master/1480-running-sum-of-1d-array) |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Anjali2622006/Codes/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Two Pointers
 |  |
 | ------- |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Anjali2622006/Codes/tree/master/0001-two-sum) |
 | [0141-linked-list-cycle](https://github.com/Anjali2622006/Codes/tree/master/0141-linked-list-cycle) |
 | [0202-happy-number](https://github.com/Anjali2622006/Codes/tree/master/0202-happy-number) |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Anjali2622006/Codes/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Linked List
 |  |
 | ------- |
@@ -80,4 +82,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/Anjali2622006/Codes/tree/master/0287-find-the-duplicate-number) |
+## Sliding Window
+|  |
+| ------- |
+| [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Anjali2622006/Codes/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 <!---LeetCode Topics End-->
