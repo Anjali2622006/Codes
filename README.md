@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/Anjali2622006/Codes/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/Anjali2622006/Codes/tree/master/0287-find-the-duplicate-number) |
 | [1480-running-sum-of-1d-array](https://github.com/Anjali2622006/Codes/tree/master/1480-running-sum-of-1d-array) |
+| [1929-concatenation-of-array](https://github.com/Anjali2622006/Codes/tree/master/1929-concatenation-of-array) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Anjali2622006/Codes/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Two Pointers
 |  |
@@ -86,4 +87,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Anjali2622006/Codes/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
+## Simulation
+|  |
+| ------- |
+| [1929-concatenation-of-array](https://github.com/Anjali2622006/Codes/tree/master/1929-concatenation-of-array) |
 <!---LeetCode Topics End-->
